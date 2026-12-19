@@ -9,7 +9,7 @@ echo "Starting install..."
 sudo pacman -Syu --noconfirm
 
 # Install official packages
-sudo pacman -S --noconfirm fastfetch hyprland steam discord easyeffects nm-connection-editor sddm prismlauncher xdg-desktop-portal xdg-desktop-portal-hyprland openbsd-netcat git curl
+sudo pacman -S --noconfirm fastfetch hyprland steam discord easyeffects nm-connection-editor sddm prismlauncher xdg-desktop-portal xdg-desktop-portal-hyprland openbsd-netcat git curl paru
 
 sudo systemctl enable sddm.service
 
@@ -17,14 +17,18 @@ sudo systemctl enable sddm.service
 paru -S --noconfirm  caelestia-shell  fthr-clips-bin
 
 cd
+mkdir -p ~/.config/hypr 
 cd ~/.config/hypr 
-rm hyprland.lua
 mv ~/cachyos-fresh-install-public/hyprland.lua .
 
 mkdir -p ~/.config/caelestia
 cd ~/.config/caelestia
-rm shell.json
 mv ~/cachyos-fresh-install-public/shell.json .
 
+paru -S aur/quickshell-git
+sudo pacman -Rdd noctalia-qs
+
 echo "Installation completed!"
+
+reboot
 
