@@ -9,7 +9,7 @@ echo "Starting install..."
 sudo pacman -Syu --noconfirm
 
 # Install official packages
-sudo pacman -S --noconfirm fastfetch hyprland steam discord easyeffects nm-connection-editor sddm prismlauncher xdg-desktop-portal xdg-desktop-portal-hyprland openbsd-netcat git curl paru
+sudo pacman -S --noconfirm fastfetch librewolf hyprland steam discord easyeffects nm-connection-editor sddm prismlauncher xdg-desktop-portal xdg-desktop-portal-hyprland openbsd-netcat git curl paru
 
 sudo systemctl enable sddm.service
 
