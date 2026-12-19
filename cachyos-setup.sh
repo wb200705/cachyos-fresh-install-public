@@ -25,8 +25,8 @@ mkdir -p ~/.config/caelestia
 cd ~/.config/caelestia
 mv ~/cachyos-fresh-install-public/shell.json .
 
-paru -S aur/quickshell-git
-sudo pacman -Rdd noctalia-qs
+paru -S -noconfirm aur/quickshell-git
+sudo pacman -Rdd -noconfirm noctalia-qs
 
 echo "Installation completed!"
 
